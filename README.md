@@ -10,7 +10,7 @@ in the website you can find my favorite drawing, The Great Wave Off Kanagawa!
 i liked it so much i even printed it out,
 this is what it looks like
 
-![The Great Wave Off Kanagawa printed out on my wall](images/great-wave-print.jpeg)
+![The Great Wave Off Kanagawa printed out on my wall](images/greate-wave-print.jpeg)
 
 and i also created a custom PCB of a hackpad and built it!
 
